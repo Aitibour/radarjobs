@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Abdel/.claude/plugins/cache/superpowers-dev/superpowers/5.0.6/skills/brainstorming/**)",
+      "Bash(bash \"C:/Users/Abdel/.claude/plugins/cache/superpowers-dev/superpowers/5.0.6/skills/brainstorming/scripts/start-server.sh\" --project-dir \"c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs\")",
+      "Bash(cat \"c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs\"/.superpowers/brainstorm/*/state/server-info)",
+      "Read(//c/Users/Abdel/.claude/plugins/cache/superpowers-dev/superpowers/5.0.6/skills/subagent-driven-development/**)",
+      "Read(//c/Users/Abdel/.claude/plugins/cache/superpowers-dev/superpowers/5.0.6/skills/requesting-code-review/**)",
+      "Bash(git -C \"c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs\" log --oneline -5)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --yes)",
+      "Bash(npx create-next-app@latest radarjobs-scaffold --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --yes)",
+      "Bash(rsync -av --exclude=.git --exclude=node_modules --exclude=README.md /tmp/radarjobs-scaffold/ 'c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/')",
+      "Bash(echo \"EXIT_CHECK:$?\")",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/next/package.json'\\).version\\)\")",
+      "Bash(npx jest *)",
+      "Bash(npx ts-jest *)",
+      "Bash(./node_modules/.bin/jest __tests__/lib/gemini.test.ts --no-coverage)",
+      "Bash(mkdir -p \"c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/app/api/jobs/[id]/analyze\")",
+      "Bash(mkdir -p \"c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/app/jobs/[id]\")",
+      "Bash(node -e \"const m = require\\('c:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/node_modules/pdf-parse/dist/pdf-parse/cjs/index.cjs'\\); console.log\\(Object.keys\\(m\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(python3 -c \"import sys,json; p=json.load\\(sys.stdin\\); print\\(json.dumps\\(p.get\\('exports', {}\\), indent=2\\)\\)\")",
+      "Bash(node -e \"const p=require\\('./node_modules/pdf-parse/package.json'\\); console.log\\(JSON.stringify\\(p.exports,null,2\\)\\)\")",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(wait)",
+      "Bash(mkdir -p \"C:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/app/api/jobs/[id]/build-cv\")",
+      "Bash(mkdir -p \"C:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/app/api/jobs/[id]/save\")",
+      "Bash(mkdir -p \"C:/Users/Abdel/Documents/Claude Code/Carrer Job ==RadarJobs/app/builder/[jobId]\")"
+    ]
+  }
+}
